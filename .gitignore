@@ -1,0 +1,7 @@
+.venv/
+.ipython/
+.jupyter_config/
+.jupyter_runtime/
+__pycache__/
+~$*.docx
+jepxSpot.csv
