@@ -2,20 +2,22 @@
 
 Thư mục này tập hợp các tài liệu gốc, phiên bản notebook tham chiếu và bài báo học thuật liên quan tới đề tài **"Dự báo thị trường điện JEPX và tối ưu hóa điều hành BESS bằng các phương pháp học máy"** (phục vụ rà soát và bảo vệ cuối kỳ).
 
-## 1. File đã tải về tại thư mục `references/`
+## 1. Tài liệu học thuật đã tải về tại `references/`
 
 | File | Nguồn / Mô tả | Ghi chú |
 |---|---|---|
-| [`sheet_thay_Hieu.xlsx`](sheet_thay_Hieu.xlsx) | [Google Sheets của thầy Hiếu](https://docs.google.com/spreadsheets/d/1uVvohFgAeR6ZP3iJ5kXYIyp_Vf2-6kwS8369pGoxETc/edit?usp=sharing) | Danh sách đăng ký đề tài của lớp (`Group 7`, `Sheet1` dòng 32–36). |
-| [`vibe_code.ipynb`](vibe_code.ipynb) | [Colab bản vibe code](https://colab.research.google.com/drive/1o2jfHahqKhGtzkrfWbS0gA_5PlEUJoMs?usp=sharing) | Bản thử nghiệm đầu (Intraday + Spot, 16 tổ hợp 4×4, K-Means, Apriori, BESS backtest). Chỉ dùng tham khảo, không dùng làm pipeline chính do rò rỉ Intraday. |
-| [`ver08.ipynb`](ver08.ipynb) | [Colab bản ver 08](https://colab.research.google.com/drive/1C6HppRLyRMh3oHfVeBvP4mO4MF5A6g_E?usp=sharing) | Bản thu hẹp bài toán sang Day-Ahead 24h, ma trận 5×5, thêm `DecimalScaler` & Conformal 90% (25 đặc trưng, dùng CSV trung gian). |
 | [`Shafer_Vovk_2008_Conformal_Prediction.pdf`](Shafer_Vovk_2008_Conformal_Prediction.pdf) | [JMLR Vol. 9 (2008)](https://jmlr.org/papers/volume9/shafer08a/shafer08a.pdf) | *A Tutorial on Conformal Prediction* — nền tảng lý thuyết khoảng tin cậy Conformal Prediction. |
 | [`Angelopoulos_Bates_Conformal_Prediction_Intro.pdf`](Angelopoulos_Bates_Conformal_Prediction_Intro.pdf) | [arXiv:2107.07511](https://arxiv.org/abs/2107.07511) | *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification*. |
 | [`Ke_2017_LightGBM.pdf`](Ke_2017_LightGBM.pdf) | [NeurIPS 2017](https://proceedings.neurips.cc/paper_files/paper/2017/file/6449f44a102fde848669bdd9eb6b76fa-Paper.pdf) | *LightGBM: A Highly Efficient Gradient Boosting Decision Tree*. |
 | [`Diebold_Mariano_1995_Comparing_Predictive_Accuracy_NBER.pdf`](Diebold_Mariano_1995_Comparing_Predictive_Accuracy_NBER.pdf) | [NBER Working Paper T0169](https://www.nber.org/papers/t0169) | *Comparing Predictive Accuracy* — nền tảng kiểm định thống kê Diebold–Mariano. |
 | [`Mincer_Zarnowitz_1969_Evaluation_Economic_Forecasts.pdf`](Mincer_Zarnowitz_1969_Evaluation_Economic_Forecasts.pdf) | [NBER Chapter c1214](https://www.nber.org/chapters/c1214) | *The Evaluation of Economic Forecasts* — hồi quy Mincer–Zarnowitz kiểm tra hiệu chuẩn dự báo. |
 
-## 2. Nguồn dữ liệu & Tài liệu trực tuyến khác (từ Note & Báo cáo)
+## 2. Nguồn dữ liệu, Colab cũ & Tài liệu trực tuyến khác (từ Note & Báo cáo)
+
+- **Sheet đăng ký đề tài của thầy Hiếu**: https://docs.google.com/spreadsheets/d/1uVvohFgAeR6ZP3iJ5kXYIyp_Vf2-6kwS8369pGoxETc/edit?usp=sharing
+- **Colab tham khảo cũ (không chỉnh sửa)**:
+  - Bản vibe code ban đầu: https://colab.research.google.com/drive/1o2jfHahqKhGtzkrfWbS0gA_5PlEUJoMs?usp=sharing
+  - Bản ver 08: https://colab.research.google.com/drive/1C6HppRLyRMh3oHfVeBvP4mO4MF5A6g_E?usp=sharing
 
 - **Dữ liệu JEPX Spot chính thức**: https://www.jepx.jp/en/electricpower/market-data/spot/ (trang chủ: https://www.jepx.jp/)
 - **Japanese Electricity Market Data Hub**: https://japanesepower.org/
