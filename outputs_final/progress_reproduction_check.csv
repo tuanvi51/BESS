@@ -1,0 +1,6 @@
+Model,Scaler_Progress,Config_Progress,MAE_Saved,MAE_Repro,Delta_MAE,RMSE_Saved,RMSE_Repro,Delta_RMSE,Ghi_chu_truy_vet
+M1_Ridge,P3_Robust,alpha=1000,2.924,2.924,-0.0004,4.024,4.024,-0.0005,Khớp đến 3 chữ số thập phân
+M2_KNN,P4_YeoJohnson,"k=60, weights=distance",3.312,3.312,-0.0003,4.552,4.552,-0.0004,Khớp đến 3 chữ số thập phân
+M3_SVR,P2_MinMax,"gamma=(1/26)/4, C=20, m=300, eps=0.2",2.776,2.776,0.0,3.839,3.839,-0.0003,Hội tụ=True (n_iter=408)
+M4_RF,P1_Standard,"trees=100, depth=12, leaf=20, mf=0.8",2.916,2.914,-0.0025,4.132,4.125,-0.0067,"Lệch so với output đã lưu; chưa xác minh nguyên nhân (sklearn 1.9.1, lgb 4.7.0)"
+M5_LGBM,P2_MinMax,"leaves=15, trees=150",2.83,2.812,-0.0175,3.935,3.911,-0.0238,"Lệch so với output đã lưu; chưa xác minh nguyên nhân (sklearn 1.9.1, lgb 4.7.0)"

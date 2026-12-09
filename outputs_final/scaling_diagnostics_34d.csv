@@ -1,0 +1,6 @@
+Scaler,Ty_trong_d2_24BienLT_pct,Ty_trong_d2_10BienLich_pct,Trung_vi_d2_34D,RBF_Kernel_gamma_1_34,Trung_lich_1NN_Val_pct
+P1_Standard,87.0,13.0,33.83,0.3697,12.5
+P2_MinMax,13.0,87.0,8.15,0.7869,97.3
+P3_Robust,87.8,12.2,32.92,0.3797,9.8
+P4_YeoJohnson,87.0,13.0,42.53,0.2863,6.2
+P5_Decimal,2.4,97.6,7.31,0.8064,97.7

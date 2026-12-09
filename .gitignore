@@ -5,3 +5,5 @@
 __pycache__/
 ~$*.docx
 jepxSpot.csv
+outputs_final/predictions_final.csv.gz
+outputs_final/checkpoints/
